@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Java Course 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css"/>
+<style>
+/* Global Styles */
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Montserrat',sans-serif;}
+body{background:#0a0f2c;color:#fff;line-height:1.6;}
+a{text-decoration:none;color:inherit;}
+img{max-width:100%;display:block;}
+
+/* Hero Section */
+header{
+    background: linear-gradient(135deg,#1a73e8,#ff5722);
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    position:relative;
+    overflow:hidden;
+}
+header h1{
+    font-size:4em;
+    margin-bottom:20px;
+    animation: fadeInDown 1.5s ease forwards;
+    opacity:0;
+}
+header p{
+    font-size:1.5em;
+    margin-bottom:40px;
+    animation: fadeInUp 1.5s ease forwards;
+    opacity:0;
+}
+header .btn{
+    display:inline-block;
+    background:#ffb347;
+    color:#0a0f2c;
+    padding:20px 50px;
+    font-weight:700;
+    border-radius:10px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.4);
+    transition:0.3s;
+    animation: fadeIn 2s ease forwards;
+    opacity:0;
+}
+header .btn:hover{
+    transform:scale(1.05);
+    box-shadow:0 12px 25px rgba(0,0,0,0.6);
+}
+
+/* Animations */
+@keyframes fadeInDown{from{opacity:0;transform:translateY(-50px);}to{opacity:1;transform:translateY(0);}}
+@keyframes fadeInUp{from{opacity:0;transform:translateY(50px);}to{opacity:1;transform:translateY(0);}}
+@keyframes fadeIn{from{opacity:0;}to{opacity:1;}}
+
+/* Container */
+.container{max-width:1000px;margin:auto;padding:60px 20px;}
+
+/* Sections */
+section{margin-bottom:60px;}
+section h2{text-align:center;color:#ffb347;margin-bottom:30px;font-size:2.5em;}
+ul{list-style-type:none;padding-left:0;}
+ul li{padding:10px 0;font-size:1.1em;position:relative;}
+ul li::before{content:"✔";color:#ffb347;position:absolute;left:-30px;font-size:1.2em;}
+
+/* Price */
+.price{text-align:center;font-size:2em;font-weight:700;margin:40px 0;}
+
+/* Testimonials */
+.testimonials{display:flex;flex-wrap:wrap;gap:20px;justify-content:center;}
+.testimonial-card{background:#1f284c;padding:30px;border-radius:15px;box-shadow:0 8px 25px rgba(0,0,0,0.6);width:320px;transition:0.4s;opacity:0;}
+.testimonial-card:hover{transform:translateY(-10px) scale(1.02);}
+.testimonial-card p{font-style:italic;margin-bottom:15px;}
+.testimonial-card h4{text-align:right;font-weight:600;}
+
+/* Instructor */
+.instructor{display:flex;flex-wrap:wrap;align-items:center;gap:20px;justify-content:center;}
+.instructor img{border-radius:50%;width:150px;height:150px;object-fit:cover;border:4px solid #ffb347;}
+.instructor-info{flex:1;min-width:250px;}
+
+/* FAQ */
+.faq-item{background:#1f284c;padding:20px;margin-bottom:15px;border-radius:12px;box-shadow:0 6px 20px rgba(0,0,0,0.4);}
+.faq-item h4{cursor:pointer;}
+.faq-item p{display:none;margin-top:10px;}
+.faq-item.show p{display:block;}
+
+/* Footer */
+footer{text-align:center;padding:30px 20px;background:#050721;font-size:0.9em;color:#ccc;}
+
+/* Responsive */
+@media(max-width:768px){
+    header h1{font-size:2.5em;}
+    header p{font-size:1.2em;}
+    .testimonial-card{width:100%;}
+    .instructor{flex-direction:column;text-align:center;}
+    .instructor img{margin:auto;}
+}
+</style>
+</head>
+<body>
+
+<!-- Hero Section -->
+<header>
+<h1>Java Course 2026</h1>
+<p>Zero to Hero – Practical & Beginner Friendly</p>
+<a class="btn" href="YOUR_RAZORPAY_PAYMENT_LINK" target="_blank">Buy Now – ₹299</a>
+</header>
+
+<div class="container">
+
+<!-- What You Will Learn -->
+<section data-aos="fade-up">
+<h2>What You Will Learn</h2>
+<ul>
+<li>Java Basics – Variables, Data Types, Loops, Functions</li>
+<li>Object-Oriented Programming – Classes, Objects, Inheritance, Polymorphism</li>
+<li>Exception Handling – Try, Catch, Finally, Custom Exceptions</li>
+<li>File Handling – Read & Write Files, Streams</li>
+<li>Collections Framework – List, Set, Map, Queue, Iterators</li>
+<li>Real Projects – Calculator, ToDo App, Mini Banking System</li>
+<li>Interview Questions – Top Java Questions in IT Companies</li>
+<li>Problem Solving – Logical Thinking & Programming Challenges</li>
+<li>Lifetime Access – Telegram Channel for Resources & Updates</li>
+<li>Career Guidance – Jobs, Freelancing, Projects</li>
+</ul>
+</section>
+
+<!-- Course Highlights -->
+<section data-aos="fade-up">
+<h2>Course Highlights</h2>
+<ul>
+<li>Beginner Friendly – No prior coding needed</li>
+<li>Hands-On Projects – Learn by doing</li>
+<li>Practical Examples – Real-world Java applications</li>
+<li>Lifetime Updates – Course evolves with new Java versions</li>
+<li>Doubt Support – Ask questions in Telegram & get answers quickly</li>
+</ul>
+</section>
+
+<!-- Instructor -->
+<section data-aos="fade-up">
+<h2>Instructor</h2>
+<div class="instructor">
+<img src="https://via.placeholder.com/150" alt="Instructor Yuvraj Singh">
+<div class="instructor-info">
+<h3>Yuvraj Singh</h3>
+<p>5+ years experience in Java & Programming. Helped 500+ students learn coding. Focus on practical skills & career growth.</p>
+</div>
+</div>
+</section>
+
+<!-- Testimonials -->
+<section data-aos="fade-up">
+<h2>Testimonials</h2>
+<div class="testimonials">
+<div class="testimonial-card" data-aos="fade-up" data-aos-delay="100">
+<p>"This course made Java super easy for me! Highly recommended."</p>
+<h4>- Aman</h4>
+</div>
+<div class="testimonial-card" data-aos="fade-up" data-aos-delay="200">
+<p>"I never thought I could code, but this course helped me."</p>
+<h4>- Priya</h4>
+</div>
+<div class="testimonial-card" data-aos="fade-up" data-aos-delay="300">
+<p>"Practical projects helped me learn Java like a pro."</p>
+<h4>- Rahul</h4>
+</div>
+</div>
+</section>
+
+<!-- FAQ -->
+<section data-aos="fade-up">
+<h2>FAQ</h2>
+<div class="faq-item">
+<h4>Do I need prior programming knowledge?</h4>
+<p>Not at all. This course is designed for complete beginners.</p>
+</div>
+<div class="faq-item">
+<h4>What is the duration of the course?</h4>
+<p>40+ hours of video tutorials along with practical projects.</p>
+</div>
+<div class="faq-item">
+<h4>How will I get access after payment?</h4>
+<p>You will be added to a private Telegram group. Please send the payment screenshot.</p>
+</div>
+</section>
+
+<!-- Price / CTA -->
+<section class="price" data-aos="fade-up">
+🔥 Limited Time Offer: Only ₹299  
+<br><br>
+<a class="btn" href="YOUR_RAZORPAY_PAYMENT_LINK" target="_blank">Buy Now – ₹299</a>
+</section>
+
+</div>
+
+<footer>
+© Full Java Course | Made with ❤️ by Yuvraj
+</footer>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+AOS.init({duration:1000});
+const faqItems = document.querySelectorAll(".faq-item h4");
+faqItems.forEach(item=>{
+item.addEventListener("click",()=>{
+    item.parentElement.classList.toggle("show");
+});
+});
+</script>
+
+</body>
+</html>
